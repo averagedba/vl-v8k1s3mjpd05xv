@@ -1,0 +1,19 @@
+Here's your cryptography scare research brief, as of December fifth.
+
+The short version. Nothing found so far shows that anyone, human or AI, has broken the encryption that protects banks, websites, or Bitcoin. What is real is a set of theoretical research results, and a government advisory telling organizations to move to quantum-safe encryption sooner.
+
+What actually happened. On November thirtieth, Anthropic released four theoretical papers about the math behind some post-quantum encryption. They describe an attack that would need a large quantum computer, which doesn't exist yet. Around December first and second, the N S A, C I S A, and the White House cyber office told national security systems to speed up their upgrades. Their joint statement says the A I findings do not present an immediate and widespread threat. Earlier, in July, Anthropic reported small attacks on a weakened version of A E S, and on a post-quantum signature scheme called HAWK that nobody uses yet. Neither affects real systems.
+
+What is truly broken. Only old algorithms, like M D five, S H A one, D E S, R C four, and ten twenty-four bit R S A. A E S two fifty-six, S H A two fifty-six, and R S A twenty forty-eight are not broken. The numbers two fifty-six and twenty forty-eight aren't comparable. They measure different things.
+
+A correction for your talking points. Encryption locks with the public key and unlocks with the private key. Signatures are the reverse: the private key signs and the public key verifies. That reverse use is what you were remembering.
+
+On quantum computers. The best estimate says breaking R S A twenty forty-eight would take under a million noisy qubits. Today's machines are roughly a thousand times too small. Harvest now, decrypt later is a real concern for long-lived secrets like medical records, which is why the migration deadlines run from twenty thirty to twenty thirty-five.
+
+On Bitcoin. The claim that S H A two fifty-six is easy to break is unsupported. The quantum risk is to the signatures, not the hash. Ethereum's twenty twenty-nine target is a planning milestone, not a promise.
+
+On the Riemann claim. There is no Riemann algorithm. The real story is a claimed proof of the Riemann hypothesis, reported as machine-verified, but not yet human-vetted or accepted by the Clay Institute. Say claimed and machine-verified.
+
+The videos. Wes Roth's emergency panel video was published November twenty-ninth, before the papers and the advisory. He says himself that parts are speculation. YouTube's Ask feature suggests Computerphile, Fireship, and a few smaller channels as the more fact-based explainers. I found nothing from Julia McCoy on quantum.
+
+Still open. I couldn't find the queen's cipher story, so I need the source from you. I haven't read the N S A advisory or Anthropic's papers directly. And I still need to pull the Berman, Computerphile, and Fireship transcripts. Nothing goes into a note for friends until you've seen the sources.

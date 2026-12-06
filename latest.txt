@@ -1,19 +1,25 @@
-Here's your cryptography scare research brief, as of December fifth.
+Here are your top ten research topics, ranked from most discussed to least. This ranking is my best estimate, based on how many notes and files each one produced. Personal items like medical, money and family are left out.
 
-The short version. Nothing found so far shows that anyone, human or AI, has broken the encryption that protects banks, websites, or Bitcoin. What is real is a set of theoretical research results, and a government advisory telling organizations to move to quantum-safe encryption sooner.
+Number ten. Ham radio. Licensing, gear and filing your reference documents.
 
-What actually happened. On November thirtieth, Anthropic released four theoretical papers about the math behind some post-quantum encryption. They describe an attack that would need a large quantum computer, which doesn't exist yet. Around December first and second, the N S A, C I S A, and the White House cyber office told national security systems to speed up their upgrades. Their joint statement says the A I findings do not present an immediate and widespread threat. Earlier, in July, Anthropic reported small attacks on a weakened version of A E S, and on a post-quantum signature scheme called HAWK that nobody uses yet. Neither affects real systems.
+Number nine. Raspberry Pi and small electronics parts. Sorting parts and choosing projects for the electronics class.
 
-What is truly broken. Only old algorithms, like M D five, S H A one, D E S, R C four, and ten twenty-four bit R S A. A E S two fifty-six, S H A two fifty-six, and R S A twenty forty-eight are not broken. The numbers two fifty-six and twenty forty-eight aren't comparable. They measure different things.
+Number eight. The theory about this year's run of infrastructure disruptions. Your idea is that most of it has boring causes, like rushed patches and old hardware, with fear amplified by the media and vendors. It is a theory, not a proven fact.
 
-A correction for your talking points. Encryption locks with the public key and unlocks with the private key. Signatures are the reverse: the private key signs and the public key verifies. That reverse use is what you were remembering.
+Number seven. Hands-free voice interaction. Talking to a Claude session while your hands and eyes are busy, with a Siri Shortcut reading the answer back. This is the voice loop project, and it may become an iPad app.
 
-On quantum computers. The best estimate says breaking R S A twenty forty-eight would take under a million noisy qubits. Today's machines are roughly a thousand times too small. Harvest now, decrypt later is a real concern for long-lived secrets like medical records, which is why the migration deadlines run from twenty thirty to twenty thirty-five.
+Number six. The AI newsletter digests. Pulling out the main ideas and turning them into plain summaries.
 
-On Bitcoin. The claim that S H A two fifty-six is easy to break is unsupported. The quantum risk is to the signatures, not the hash. Ethereum's twenty twenty-nine target is a planning milestone, not a promise.
+Number five. Label printing. Getting a label printer to produce the layouts you want.
 
-On the Riemann claim. There is no Riemann algorithm. The real story is a claimed proof of the Riemann hypothesis, reported as machine-verified, but not yet human-vetted or accepted by the Clay Institute. Say claimed and machine-verified.
+Number four. Local AI workstations. Running open models on a borrowed DGX Spark, and how to route requests across several machines.
 
-The videos. Wes Roth's emergency panel video was published November twenty-ninth, before the papers and the advisory. He says himself that parts are speculation. YouTube's Ask feature suggests Computerphile, Fireship, and a few smaller channels as the more fact-based explainers. I found nothing from Julia McCoy on quantum.
+Number three. Your memory and note systems. Open Brain, local brain, and vector search in Postgres, so that what you say is found again later.
 
-Still open. I couldn't find the queen's cipher story, so I need the source from you. I haven't read the N S A advisory or Anthropic's papers directly. And I still need to pull the Berman, Computerphile, and Fireship transcripts. Nothing goes into a note for friends until you've seen the sources.
+Number two. The ZX Spectrum Next. Building programs on the Mac, imaging and backing up the memory cards, and updating to the latest system release.
+
+And number one. The crystal radio and Science Fair kit. The student's coil, how many turns to wind, how to measure the original coil with a meter, and the redrawn board diagrams.
+
+The cryptography scare is brand new, so it ranks lower by volume but is the most active this week. The short version: no one has broken the ciphers in use today, and official advisories say there is no immediate threat.
+
+That is the list. Say "Cairn briefing" any time to hear the latest again.

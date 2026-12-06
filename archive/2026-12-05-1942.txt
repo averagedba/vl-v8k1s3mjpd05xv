@@ -1,0 +1,25 @@
+Here are your top ten research topics, ranked from most discussed to least. This ranking is my best estimate, based on how many notes and files each one produced. Personal items like medical, money and family are left out.
+
+Number ten. Ham radio. Licensing, gear and filing your reference documents.
+
+Number nine. Raspberry Pi and small electronics parts. Sorting parts and choosing projects for the electronics class.
+
+Number eight. The theory about this year's run of infrastructure disruptions. Your idea is that most of it has boring causes, like rushed patches and old hardware, with fear amplified by the media and vendors. It is a theory, not a proven fact.
+
+Number seven. Hands-free voice interaction. Talking to a Claude session while your hands and eyes are busy, with a Siri Shortcut reading the answer back. This is the voice loop project, and it may become an iPad app.
+
+Number six. The AI newsletter digests. Pulling out the main ideas and turning them into plain summaries.
+
+Number five. Label printing. Getting a label printer to produce the layouts you want.
+
+Number four. Local AI workstations. Running open models on a borrowed DGX Spark, and how to route requests across several machines.
+
+Number three. Your memory and note systems. Open Brain, local brain, and vector search in Postgres, so that what you say is found again later.
+
+Number two. The ZX Spectrum Next. Building programs on the Mac, imaging and backing up the memory cards, and updating to the latest system release.
+
+And number one. The crystal radio and Science Fair kit. The student's coil, how many turns to wind, how to measure the original coil with a meter, and the redrawn board diagrams.
+
+The cryptography scare is brand new, so it ranks lower by volume but is the most active this week. The short version: no one has broken the ciphers in use today, and official advisories say there is no immediate threat.
+
+That is the list. Say "Cairn briefing" any time to hear the latest again.
